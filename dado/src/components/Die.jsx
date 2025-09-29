@@ -1,6 +1,6 @@
-function Die(params){
-    const dados = ["⚀","⚁","⚂","⚃","⚄","⚅"];
-    return <span>{dados[params.num]}</span>
-}
+import React from "react";
 
-export default Die;
+export default function Die({ num }) {
+  const dados = ["⚀", "⚁", "⚂", "⚃", "⚄", "⚅"];
+  return <span className="die">{dados[num]}</span>;
+}
